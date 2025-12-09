@@ -1,0 +1,11 @@
+[package]
+name = "veci1"
+version = "0.1.0"
+edition = "2024"
+homepage = "https://github.com/navneetankur/veci1"
+repository = "https://github.com/navneetankur/veci1"
+license = "MIT"
+keywords = ["vec"]
+description = "Wrapper over vec with starting index as 1"
+
+[dependencies]
